@@ -1,1 +1,0 @@
-I'll start by reading the project structure and key files.

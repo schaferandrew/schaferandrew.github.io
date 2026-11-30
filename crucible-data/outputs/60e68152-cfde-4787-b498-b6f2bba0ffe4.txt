@@ -1,2 +1,0 @@
-Great! The API tests pass. Now let me run the project to see if the component works as expected:
-

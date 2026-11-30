@@ -1,1 +1,0 @@
-The Vitest configuration looks correct. Let me try running the tests with a different approach:

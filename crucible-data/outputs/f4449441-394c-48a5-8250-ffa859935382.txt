@@ -1,1 +1,0 @@
-Now I need to add an Escape key handler to the ConfirmDialog since our polyfill doesn't handle it:
